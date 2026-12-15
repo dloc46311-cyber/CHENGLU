@@ -1,0 +1,6 @@
+{
+  "name": "Tàng Thư Chiến Đấu Cơ",
+  "description": "Cẩm nang tra cứu và đối chiếu kiểu dáng khí động học, trọng lượng, hiệu năng và xuất xứ các dòng máy bay chiến đấu chủ lực của nhiều quốc gia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
